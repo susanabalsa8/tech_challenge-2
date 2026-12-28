@@ -1,0 +1,430 @@
+{
+ "linhas": {
+  "customers": 99441,
+  "orders": 99441,
+  "order_items": 112650,
+  "payments": 103886,
+  "order_reviews": 99224,
+  "products": 32951,
+  "sellers": 3095,
+  "geolocation": 1000163,
+  "translation": 71
+ },
+ "periodo": [
+  "2016-09-04 21:15:19",
+  "2018-10-17 17:30:18"
+ ],
+ "clientes_unicos": 96096,
+ "sellers": 3095,
+ "produtos": 32951,
+ "categorias": 73,
+ "status_pct": {
+  "delivered": 97.02,
+  "shipped": 1.11,
+  "canceled": 0.63,
+  "unavailable": 0.61,
+  "invoiced": 0.32,
+  "processing": 0.3,
+  "created": 0.01,
+  "approved": 0.0
+ },
+ "clientes_regiao_pct": {
+  "Sudeste": 68.6,
+  "Sul": 14.2,
+  "Nordeste": 9.5,
+  "Centro-Oeste": 5.8,
+  "Norte": 1.9
+ },
+ "clientes_SP_pct": 41.9,
+ "sellers_regiao_pct": {
+  "Sudeste": 73.9,
+  "Sul": 21.6,
+  "Centro-Oeste": 2.6,
+  "Nordeste": 1.8,
+  "Norte": 0.2
+ },
+ "sellers_SP_pct": 59.7,
+ "pedidos_regiao_pct": {
+  "Sudeste": 68.6,
+  "Sul": 14.2,
+  "Nordeste": 9.4,
+  "Centro-Oeste": 5.8,
+  "Norte": 1.9
+ },
+ "reviews_pedidos_com_review": 98673,
+ "nota_dist_pct": {
+  "1": 11.5,
+  "2": 3.2,
+  "3": 8.2,
+  "4": 19.3,
+  "5": 57.8
+ },
+ "nota_media": 4.09,
+ "csat_pct": 77.1,
+ "neutros_pct": 8.2,
+ "insatisfeitos_pct": 14.7,
+ "reviews_com_comentario_pct": 41.3,
+ "entregues_n": 96470,
+ "atraso_pct": 6.8,
+ "atraso_n": 6534,
+ "dias_entrega_media": 12.6,
+ "dias_entrega_mediana": 10.2,
+ "dias_prometido_media": 23.7,
+ "folga_media_dias_no_prazo": 13.5,
+ "entregue_antes_prazo_pct": 91.9,
+ "nota_media_por_atraso": {
+  "false": 4.29,
+  "true": 2.27
+ },
+ "nota_1_2_pct_por_atraso": {
+  "false": 9.3,
+  "true": 62.4
+ },
+ "csat_pct_por_atraso": {
+  "false": 82.7,
+  "true": 26.7
+ },
+ "nota_5_pct_por_atraso": {
+  "false": 62.3,
+  "true": 16.5
+ },
+ "notas_1_2_entregues_que_atrasaram_pct": 32.5,
+ "notas_1_2_pedido_nao_entregue_pct": 15.3,
+ "notas_1_2_total_n": 14494,
+ "por_regiao": {
+  "Centro-Oeste": {
+   "dias": 15.02,
+   "atraso": 6.53,
+   "nota": 4.13,
+   "n": 5624
+  },
+  "Nordeste": {
+   "dias": 20.01,
+   "atraso": 12.72,
+   "nota": 3.97,
+   "n": 9044
+  },
+  "Norte": {
+   "dias": 22.59,
+   "atraso": 8.57,
+   "nota": 4.03,
+   "n": 1796
+  },
+  "Sudeste": {
+   "dias": 10.75,
+   "atraso": 6.12,
+   "nota": 4.18,
+   "n": 66193
+  },
+  "Sul": {
+   "dias": 14.03,
+   "atraso": 5.9,
+   "nota": 4.19,
+   "n": 13813
+  }
+ },
+ "estados_mais_lentos": {
+  "RR": {
+   "dias": 29.388,
+   "atraso": 0.122,
+   "n": 41
+  },
+  "AP": {
+   "dias": 27.185,
+   "atraso": 0.03,
+   "n": 67
+  },
+  "AM": {
+   "dias": 26.426,
+   "atraso": 0.028,
+   "n": 145
+  },
+  "AL": {
+   "dias": 24.544,
+   "atraso": 0.214,
+   "n": 397
+  },
+  "PA": {
+   "dias": 23.773,
+   "atraso": 0.112,
+   "n": 946
+  }
+ },
+ "estados_maior_atraso_n300": {
+  "AL": {
+   "dias": 24.544,
+   "atraso": 0.214,
+   "n": 397
+  },
+  "MA": {
+   "dias": 21.573,
+   "atraso": 0.174,
+   "n": 717
+  },
+  "SE": {
+   "dias": 21.52,
+   "atraso": 0.152,
+   "n": 335
+  },
+  "PI": {
+   "dias": 19.457,
+   "atraso": 0.139,
+   "n": 476
+  },
+  "CE": {
+   "dias": 21.267,
+   "atraso": 0.138,
+   "n": 1279
+  }
+ },
+ "SP_dias": 8.8,
+ "SP_atraso": 4.5,
+ "neg_com_comentario_n": 10839,
+ "neg_com_comentario_pct": 74.8,
+ "temas_neg_pct": {
+  "entrega_prazo": 53.1,
+  "nao_recebido": 27.0,
+  "produto_errado_diferente": 7.2,
+  "defeito_danificado": 6.3,
+  "incompleto_faltando": 12.0,
+  "atendimento_contato": 7.3
+ },
+ "pagamento_tipo_pct_transacoes": {
+  "credit_card": 73.9,
+  "boleto": 19.0,
+  "voucher": 5.6,
+  "debit_card": 1.5,
+  "not_defined": 0.0
+ },
+ "cartao_parcelado_pct": 66.9,
+ "cartao_parcelas_media": 3.5,
+ "ticket_medio": 160.99,
+ "ticket_mediano": 105.29,
+ "receita_total_pagamentos": 16008872.12,
+ "ltv_medio": 166.59,
+ "ltv_uma_compra": 161.82,
+ "ltv_recorrentes": 314.99,
+ "projecao_receita_por_ponto_de_recompra": 154705.0,
+ "ticket_2a_compra": 149.16,
+ "cenarios_ltv": {
+  "5%": {
+   "clientes": 4655,
+   "receita_adicional": 694340,
+   "receita_pct": 4.3,
+   "recompra_pct": 8.0,
+   "ltv": 173.82
+  },
+  "10%": {
+   "clientes": 9310,
+   "receita_adicional": 1388680,
+   "receita_pct": 8.7,
+   "recompra_pct": 12.8,
+   "ltv": 181.04
+  },
+  "20%": {
+   "clientes": 18620,
+   "receita_adicional": 2777360,
+   "receita_pct": 17.3,
+   "recompra_pct": 22.5,
+   "ltv": 195.49
+  }
+ },
+ "referencias_mercado_recompra_pct": {
+  "Bluecore (2024)": 16.5,
+  "Rivo (2026)": 28.2
+ },
+ "frete_share_medio_pct": 20.9,
+ "frete_share_por_regiao_pct": {
+  "Centro-Oeste": 22.7,
+  "Nordeste": 26.3,
+  "Norte": 28.4,
+  "Sudeste": 19.5,
+  "Sul": 22.3
+ },
+ "frete_medio_por_regiao": {
+  "Centro-Oeste": 26.57,
+  "Nordeste": 35.92,
+  "Norte": 41.37,
+  "Sudeste": 19.86,
+  "Sul": 24.43
+ },
+ "top10pct_sellers_n": 310,
+ "top10pct_sellers_receita_pct": 67.6,
+ "sellers_com_vendas": 3095,
+ "sellers_ate_10_itens_pct": 57.6,
+ "sellers_30mais_pedidos": 627,
+ "sellers_30mais_atraso_acima_15pct": 37,
+ "sellers_30mais_atraso_p90": 12.6,
+ "sellers_30mais_atraso_mediana": 5.5,
+ "top5_categorias_pedidos": {
+  "cama_mesa_banho": 9417,
+  "beleza_saude": 8836,
+  "esporte_lazer": 7720,
+  "informatica_acessorios": 6689,
+  "moveis_decoracao": 6449
+ },
+ "top5_categorias_share_pct": 39.6,
+ "piores_categorias_n500": {
+  "moveis_escritorio": {
+   "n": 1263,
+   "nota": 3.62
+  },
+  "cama_mesa_banho": {
+   "n": 9313,
+   "nota": 3.97
+  },
+  "telefonia": {
+   "n": 4168,
+   "nota": 4.0
+  },
+  "moveis_decoracao": {
+   "n": 6398,
+   "nota": 4.01
+  },
+  "informatica_acessorios": {
+   "n": 6649,
+   "nota": 4.03
+  }
+ },
+ "melhores_categorias_n500": {
+  "livros_interesse_geral": {
+   "n": 508,
+   "nota": 4.46
+  },
+  "malas_acessorios": {
+   "n": 1030,
+   "nota": 4.33
+  },
+  "papelaria": {
+   "n": 2295,
+   "nota": 4.25
+  }
+ },
+ "clientes_recompra_pct": 3.1,
+ "clientes_compra_unica_pct": 96.9,
+ "pedidos_por_cliente": 1.03,
+ "recompra_por_nota_1a_compra": {
+  "false": 3.08,
+  "true": 3.12
+ },
+ "mensal": {
+  "2016-09-01": 4,
+  "2016-10-01": 324,
+  "2016-11-01": 0,
+  "2016-12-01": 1,
+  "2017-01-01": 800,
+  "2017-02-01": 1780,
+  "2017-03-01": 2682,
+  "2017-04-01": 2404,
+  "2017-05-01": 3700,
+  "2017-06-01": 3245,
+  "2017-07-01": 4026,
+  "2017-08-01": 4331,
+  "2017-09-01": 4285,
+  "2017-10-01": 4631,
+  "2017-11-01": 7544,
+  "2017-12-01": 5673,
+  "2018-01-01": 7269,
+  "2018-02-01": 6728,
+  "2018-03-01": 7211,
+  "2018-04-01": 6939,
+  "2018-05-01": 6873,
+  "2018-06-01": 6167,
+  "2018-07-01": 6292,
+  "2018-08-01": 6512,
+  "2018-09-01": 16,
+  "2018-10-01": 4
+ },
+ "jan_ago_2017": 22968,
+ "jan_ago_2018": 53991,
+ "cresc_jan_ago_pct": 135.1,
+ "pedidos_black_friday_2017": 1176,
+ "media_diaria_out2017": 149.4,
+ "atraso_por_mes": {
+  "2016-09": 100.0,
+  "2016-10": 0.8,
+  "2016-12": 0.0,
+  "2017-01": 2.9,
+  "2017-02": 3.0,
+  "2017-03": 4.6,
+  "2017-04": 6.6,
+  "2017-05": 3.0,
+  "2017-06": 3.0,
+  "2017-07": 2.8,
+  "2017-08": 2.9,
+  "2017-09": 4.4,
+  "2017-10": 4.2,
+  "2017-11": 12.4,
+  "2017-12": 7.5,
+  "2018-01": 5.7,
+  "2018-02": 14.1,
+  "2018-03": 19.0,
+  "2018-04": 4.5,
+  "2018-05": 6.6,
+  "2018-06": 1.2,
+  "2018-07": 3.4,
+  "2018-08": 6.2
+ },
+ "mes_maior_volume": "2017-11-01",
+ "comentarios_total": 40775,
+ "entregues_no_prazo_pct": 93.2,
+ "notas_1_2_falha_entrega_pct": 42.8,
+ "csat_nao_entregue_pct": 14.4,
+ "nota_por_dias_atraso": {
+  "no prazo": 4.29,
+  "1-3": 3.29,
+  "4-7": 2.1,
+  "8-14": 1.67,
+  "15+": 1.72
+ },
+ "projecao_logistica": {
+  "atrasados_avaliados": 6381,
+  "deixam_de_atrasar": 3190,
+  "notas_1_2_a_menos": 1696,
+  "pct_das_notas_1_2": 11.7,
+  "nota_media_atual": 4.09,
+  "nota_media_projetada": 4.15
+ },
+ "postagem_apos_limite_pct": 9.0,
+ "atraso_se_postagem_no_prazo_pct": 5.4,
+ "atraso_se_postagem_tarde_pct": 20.8,
+ "rotas_30mais": {
+  "n": 124,
+  "cobertura_pct": 97.7,
+  "atraso_min_pct": 0.0,
+  "atraso_max_pct": 30.6
+ },
+ "pedidos_com_mais_de_um_seller_pct": 1.3,
+ "dias_ate_2a_compra": {
+  "mediana": 27,
+  "ate_90_dias_pct": 69.0
+ },
+ "recompra_por_categoria_1a_compra_pct": {
+  "consoles_games": 1.7,
+  "eletronicos": 1.8,
+  "cool_stuff": 1.9,
+  "automotivo": 2.1,
+  "papelaria": 2.2,
+  "relogios_presentes": 2.3,
+  "moveis_escritorio": 2.3,
+  "bebes": 2.4,
+  "brinquedos": 2.4,
+  "telefonia": 2.5,
+  "utilidades_domesticas": 2.8,
+  "beleza_saude": 2.9,
+  "perfumaria": 2.9,
+  "pet_shop": 3.0,
+  "informatica_acessorios": 3.0,
+  "ferramentas_jardim": 3.0,
+  "esporte_lazer": 4.0,
+  "cama_mesa_banho": 4.5,
+  "moveis_decoracao": 4.6,
+  "fashion_bolsas_e_acessorios": 5.7
+ },
+ "recompra_por_grupo_csat_pct": {
+  "satisfeitos": 3.1,
+  "neutros": 3.0,
+  "insatisfeitos": 3.1
+ },
+ "comentarios_negativos_por_mes_2018": 798
+}

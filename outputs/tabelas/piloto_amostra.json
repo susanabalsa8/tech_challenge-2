@@ -1,0 +1,24 @@
+{
+ "Logistica": {
+  "controle_pct": 26.0,
+  "tratado_pct": 19.5,
+  "n_por_grupo_poder_80": 650,
+  "elegiveis_por_mes": 660,
+  "semanas_inclusao": 8,
+  "n_por_grupo_no_prazo": 607,
+  "poder_no_prazo": 0.77,
+  "semanas_acompanhamento": 4,
+  "semana_da_decisao": 12
+ },
+ "Retencao": {
+  "controle_pct": 0.93,
+  "tratado_pct": 1.53,
+  "n_por_grupo_poder_80": 5294,
+  "elegiveis_por_mes": 2603,
+  "semanas_inclusao": 18,
+  "n_por_grupo_no_prazo": 5387,
+  "poder_no_prazo": 0.81,
+  "semanas_acompanhamento": 13,
+  "semana_da_decisao": 31
+ }
+}

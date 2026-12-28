@@ -1,0 +1,312 @@
+{
+ "base_dataset": {
+  "pedidos_mes_2018": 6749,
+  "taxa_atraso_2018_pct": 7.7,
+  "comentarios_negativos_mes": 798,
+  "comentarios_neutros_mes": 251,
+  "comentarios_mes": 2854,
+  "novos_clientes_mes": 6507,
+  "pct_notas12_atrasados": 62.4,
+  "pct_notas12_no_prazo": 9.3,
+  "csat_atrasados_pct": 26.7,
+  "csat_no_prazo_pct": 82.7,
+  "recompra_90d": {
+   "periodo_inteiro_pct": 3.1,
+   "ate_90d_da_1a_compra_pct": 2.35,
+   "ate_90d_da_1a_compra_n": 78125,
+   "entregues_n": 93247,
+   "recompraram_antes_d7_n": 1291,
+   "elegivel_d7_90d_pct": 0.93,
+   "elegivel_d7_90d_n": 33581,
+   "elegivel_d7_90d_voltaram": 312
+  }
+ },
+ "ai_rice": {
+  "Logistica": {
+   "alcance_mes": 6749,
+   "impacto": 2,
+   "confianca": 0.8,
+   "esforco_pm": 3,
+   "pontuacao": 3599
+  },
+  "Reviews": {
+   "alcance_mes": 2854,
+   "impacto": 1,
+   "confianca": 0.8,
+   "esforco_pm": 1.5,
+   "pontuacao": 1522
+  },
+  "Retencao": {
+   "alcance_mes": 6507,
+   "impacto": 2,
+   "confianca": 0.5,
+   "esforco_pm": 2.5,
+   "pontuacao": 2603
+  },
+  "Atendimento": {
+   "alcance_mes": 782,
+   "impacto": 1,
+   "confianca": 0.3,
+   "esforco_pm": 4,
+   "pontuacao": 59
+  }
+ },
+ "viabilidade_pior_dimensao": {
+  "Logistica": 3,
+  "Reviews": 4,
+  "Retencao": 3,
+  "Atendimento": 1
+ },
+ "eliminatorios": {
+  "Logistica": [],
+  "Reviews": [],
+  "Retencao": [],
+  "Atendimento": [
+   "dados"
+  ]
+ },
+ "impacto_1a5": {
+  "Logistica": 5,
+  "Reviews": 3,
+  "Retencao": 4,
+  "Atendimento": 3
+ },
+ "risco_1a5": {
+  "Logistica": 2,
+  "Reviews": 2,
+  "Retencao": 3,
+  "Atendimento": 4
+ },
+ "cenarios": {
+  "conservador": {
+   "Logistica": {
+    "valor": 94.91,
+    "custo_llm": 42.07,
+    "custo_humano": 30.0,
+    "atrasos_evitados": 3.91,
+    "notas12_evitadas": 2.08,
+    "contatos_evitados": 15.82,
+    "custo_op": 72.07,
+    "construcao_reais": 60000,
+    "liquido_mensal_por_mil_pedidos": 22.85,
+    "volume_equilibrio_12m_pedidos_mes": 262606,
+    "escala_dataset": {
+     "valor_anual": 7687,
+     "custo_op_anual": 5836,
+     "retorno_valor_sobre_custo_total": 0.1
+    }
+   },
+   "Reviews": {
+    "valor": 165.62,
+    "custo_llm": 19.77,
+    "custo_humano": 24.79,
+    "horas_liberadas": 4.14,
+    "custo_op": 44.56,
+    "construcao_reais": 30000.0,
+    "liquido_mensal_por_mil_pedidos": 121.05,
+    "volume_equilibrio_12m_pedidos_mes": 24783,
+    "escala_dataset": {
+     "valor_anual": 13413,
+     "custo_op_anual": 3609,
+     "retorno_valor_sobre_custo_total": 0.34
+    }
+   },
+   "Retencao": {
+    "valor": 25.89,
+    "custo_llm": 9.01,
+    "custo_incentivo": 23.72,
+    "clientes_abordados": 385.66,
+    "recompras_extra": 1.16,
+    "gmv_extra": 172.58,
+    "custo_op": 32.73,
+    "construcao_reais": 50000.0,
+    "liquido_mensal_por_mil_pedidos": -6.84,
+    "volume_equilibrio_12m_pedidos_mes": null,
+    "escala_dataset": {
+     "valor_anual": 2096,
+     "custo_op_anual": 2651,
+     "retorno_valor_sobre_custo_total": 0.03
+    }
+   }
+  },
+  "referencia": {
+   "Logistica": {
+    "valor": 111.32,
+    "custo_llm": 42.07,
+    "custo_humano": 30.0,
+    "atrasos_evitados": 6.51,
+    "notas12_evitadas": 3.46,
+    "contatos_evitados": 18.55,
+    "custo_op": 72.07,
+    "construcao_reais": 60000,
+    "liquido_mensal_por_mil_pedidos": 39.25,
+    "volume_equilibrio_12m_pedidos_mes": 152855,
+    "escala_dataset": {
+     "valor_anual": 9015,
+     "custo_op_anual": 5836,
+     "retorno_valor_sobre_custo_total": 0.12
+    }
+   },
+   "Reviews": {
+    "valor": 165.62,
+    "custo_llm": 19.77,
+    "custo_humano": 24.79,
+    "horas_liberadas": 4.14,
+    "custo_op": 44.56,
+    "construcao_reais": 30000.0,
+    "liquido_mensal_por_mil_pedidos": 121.05,
+    "volume_equilibrio_12m_pedidos_mes": 24783,
+    "escala_dataset": {
+     "valor_anual": 13413,
+     "custo_op_anual": 3609,
+     "retorno_valor_sobre_custo_total": 0.34
+    }
+   },
+   "Retencao": {
+    "valor": 51.77,
+    "custo_llm": 9.01,
+    "custo_incentivo": 29.5,
+    "clientes_abordados": 385.66,
+    "recompras_extra": 2.31,
+    "gmv_extra": 345.15,
+    "custo_op": 38.52,
+    "construcao_reais": 50000.0,
+    "liquido_mensal_por_mil_pedidos": 13.26,
+    "volume_equilibrio_12m_pedidos_mes": 377164,
+    "escala_dataset": {
+     "valor_anual": 4193,
+     "custo_op_anual": 3119,
+     "retorno_valor_sobre_custo_total": 0.07
+    }
+   }
+  },
+  "ambicioso": {
+   "Logistica": {
+    "valor": 127.72,
+    "custo_llm": 42.07,
+    "custo_humano": 30.0,
+    "atrasos_evitados": 9.11,
+    "notas12_evitadas": 4.84,
+    "contatos_evitados": 21.29,
+    "custo_op": 72.07,
+    "construcao_reais": 60000,
+    "liquido_mensal_por_mil_pedidos": 55.66,
+    "volume_equilibrio_12m_pedidos_mes": 107802,
+    "escala_dataset": {
+     "valor_anual": 10344,
+     "custo_op_anual": 5836,
+     "retorno_valor_sobre_custo_total": 0.13
+    }
+   },
+   "Reviews": {
+    "valor": 165.62,
+    "custo_llm": 19.77,
+    "custo_humano": 24.79,
+    "horas_liberadas": 4.14,
+    "custo_op": 44.56,
+    "construcao_reais": 30000.0,
+    "liquido_mensal_por_mil_pedidos": 121.05,
+    "volume_equilibrio_12m_pedidos_mes": 24783,
+    "escala_dataset": {
+     "valor_anual": 13413,
+     "custo_op_anual": 3609,
+     "retorno_valor_sobre_custo_total": 0.34
+    }
+   },
+   "Retencao": {
+    "valor": 77.66,
+    "custo_llm": 9.01,
+    "custo_incentivo": 35.29,
+    "clientes_abordados": 385.66,
+    "recompras_extra": 3.47,
+    "gmv_extra": 517.73,
+    "custo_op": 44.3,
+    "construcao_reais": 50000.0,
+    "liquido_mensal_por_mil_pedidos": 33.36,
+    "volume_equilibrio_12m_pedidos_mes": 149887,
+    "escala_dataset": {
+     "valor_anual": 6289,
+     "custo_op_anual": 3588,
+     "retorno_valor_sobre_custo_total": 0.1
+    }
+   }
+  }
+ },
+ "kpis_projetados": {
+  "Logistica": {
+   "taxa_atraso_de_pct": 7.7,
+   "taxa_atraso_para_pct": 7.08,
+   "notas12_evitadas_por_mil_pedidos": 3.46,
+   "atraso_conservador_pct": 7.34,
+   "atraso_referencia_pct": 7.08,
+   "atraso_ambicioso_pct": 6.82
+  },
+  "Retencao": {
+   "recompra_de_pct": 0.93,
+   "recompra_abordados_para_pct": 1.53
+  }
+ },
+ "custo_llm": {
+  "por_chamada_reais": 0.0467,
+  "por_caso_reais": {
+   "Logistica": 0.421,
+   "Reviews": 0.047,
+   "Retencao": 0.023
+  }
+ },
+ "portfolio": {
+  "conservador": {
+   "construcao_total": 140000.0,
+   "liquido_mensal_por_mil_pedidos": 137.06,
+   "volume_equilibrio_12m_pedidos_mes": 102148
+  },
+  "referencia": {
+   "construcao_total": 140000.0,
+   "liquido_mensal_por_mil_pedidos": 173.56,
+   "volume_equilibrio_12m_pedidos_mes": 80662
+  },
+  "ambicioso": {
+   "construcao_total": 140000.0,
+   "liquido_mensal_por_mil_pedidos": 210.07,
+   "volume_equilibrio_12m_pedidos_mes": 66645
+  }
+ },
+ "onda_agora": {
+  "conservador": {
+   "construcao_total": 90000.0,
+   "liquido_mensal_por_mil_pedidos": 143.9,
+   "volume_equilibrio_12m_pedidos_mes": 62543
+  },
+  "referencia": {
+   "construcao_total": 90000.0,
+   "liquido_mensal_por_mil_pedidos": 160.31,
+   "volume_equilibrio_12m_pedidos_mes": 56143
+  },
+  "ambicioso": {
+   "construcao_total": 90000.0,
+   "liquido_mensal_por_mil_pedidos": 176.71,
+   "volume_equilibrio_12m_pedidos_mes": 50931
+  }
+ },
+ "portfolio_referencia": {
+  "construcao_total": 140000.0,
+  "liquido_mensal_por_mil_pedidos": 173.56,
+  "volume_equilibrio_12m_pedidos_mes": 80662
+ },
+ "sensibilidade_llm_em_dobro": {
+  "portfolio": {
+   "construcao_total": 140000.0,
+   "liquido_mensal_por_mil_pedidos": 102.71,
+   "volume_equilibrio_12m_pedidos_mes": 136300
+  },
+  "onda_agora": {
+   "construcao_total": 90000.0,
+   "liquido_mensal_por_mil_pedidos": 98.47,
+   "volume_equilibrio_12m_pedidos_mes": 91398
+  }
+ },
+ "retencao_teto_antigo_por_abordado": {
+  "custo_por_mil_pedidos": 1928.0,
+  "valor_por_mil_pedidos": 52.0
+ }
+}

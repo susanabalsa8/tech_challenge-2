@@ -1,0 +1,85 @@
+{
+ "casos": [
+  {
+   "id": "L1",
+   "momento": "2018-03-10",
+   "gatilho": "prazo-limite de postagem vencido sem postagem",
+   "pedido": "08d61eb4…",
+   "data_compra": "2018-03-05",
+   "prazo_limite_postagem": "2018-03-09",
+   "data_prometida": "2018-03-29",
+   "data_postagem": null,
+   "rota": "PR → SP",
+   "probabilidade_modelo": null,
+   "faixa_modelo": null,
+   "eventos_externos": [],
+   "memoria": []
+  },
+  {
+   "id": "L2",
+   "momento": "2018-03-12",
+   "gatilho": "verificação de 24 h: segue sem postagem e sem resposta do seller",
+   "pedido": "08d61eb4…",
+   "data_compra": "2018-03-05",
+   "prazo_limite_postagem": "2018-03-09",
+   "data_prometida": "2018-03-29",
+   "data_postagem": null,
+   "rota": "PR → SP",
+   "probabilidade_modelo": null,
+   "faixa_modelo": null,
+   "eventos_externos": [],
+   "memoria": [
+    "2018-03-10: cobrar_seller (1ª cobrança), sem resposta",
+    "2018-03-11: verificação, sem resposta"
+   ]
+  },
+  {
+   "id": "L3",
+   "momento": "2018-03-23",
+   "gatilho": "postagem registrada",
+   "pedido": "08d61eb4…",
+   "data_compra": "2018-03-05",
+   "prazo_limite_postagem": "2018-03-09",
+   "data_prometida": "2018-03-29",
+   "data_postagem": "2018-03-23",
+   "rota": "PR → SP",
+   "distancia_km": 445,
+   "folga_restante_dias": 5.1,
+   "tempo_medio_da_rota_dias_da_postagem_a_entrega": 7.7,
+   "historico_atraso_rota_pct": 3.2,
+   "historico_atraso_seller_pct": 8.2,
+   "probabilidade_modelo": 0.574,
+   "faixa_modelo": "alto",
+   "eventos_externos": [],
+   "memoria": [
+    "2018-03-10: 1ª cobrança",
+    "2018-03-12: 2ª cobrança, aviso ao cliente e caso escalado para Operações"
+   ]
+  },
+  {
+   "id": "L4",
+   "momento": "2018-05-25",
+   "gatilho": "verificação de pedido em trânsito",
+   "pedido": "b5c0376b…",
+   "data_compra": "2018-05-21",
+   "prazo_limite_postagem": "2018-05-23",
+   "data_postagem": "2018-05-22",
+   "data_prometida": "2018-05-29",
+   "rota": "PR → PR",
+   "distancia_km": 42,
+   "historico_atraso_rota_pct": 1.9,
+   "historico_atraso_seller_pct": 5.6,
+   "probabilidade_modelo": 0.019,
+   "faixa_modelo": "baixo",
+   "rastreio": "não disponível no dataset",
+   "eventos_externos": [
+    {
+     "desde": "2018-05-21",
+     "evento": "paralisação nacional dos caminhoneiros, com bloqueio de estradas; Correios suspenderam serviços com hora marcada e ampliaram os prazos de Sedex e PAC",
+     "fonte": "Agência Brasil"
+    }
+   ],
+   "memoria": []
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "treino_n": 43425,
+ "teste_n": 52777,
+ "taxa_atraso_treino_pct": 5.6,
+ "taxa_atraso_teste_pct": 7.7,
+ "atrasos_teste_n": 4078,
+ "auc": {
+  "regra_fase1": 0.594,
+  "regressao_logistica": 0.744,
+  "gradient_boosting": 0.704
+ },
+ "average_precision": {
+  "regressao_logistica": 0.24,
+  "gradient_boosting": 0.275
+ },
+ "regra_fase1": {
+  "alertas": 4823,
+  "alertas_pct": 9.1,
+  "precisao_pct": 22.4,
+  "atrasos_capturados_pct": 26.5
+ },
+ "modelo_escolhido": "gradient_boosting",
+ "captura_mesmo_volume_por_modelo": {
+  "regressao_logistica": {
+   "alertas": 4823,
+   "precisao_pct": 26.9,
+   "atrasos_capturados_pct": 31.8
+  },
+  "gradient_boosting": {
+   "alertas": 4823,
+   "precisao_pct": 27.1,
+   "atrasos_capturados_pct": 32.1
+  }
+ },
+ "modelo_mesmo_volume_da_regra": {
+  "alertas": 4823,
+  "precisao_pct": 27.1,
+  "atrasos_capturados_pct": 32.1
+ },
+ "modelo_top10pct": {
+  "alertas": 5278,
+  "precisao_pct": 26.0,
+  "atrasos_capturados_pct": 33.7
+ },
+ "modelo_top5pct": {
+  "alertas": 2639,
+  "precisao_pct": 35.1,
+  "atrasos_capturados_pct": 22.7
+ },
+ "modelo_top20pct": {
+  "alertas": 10555,
+  "precisao_pct": 18.8,
+  "atrasos_capturados_pct": 48.7
+ },
+ "meses_teste": 8,
+ "alertas_por_mes_top10pct": 660,
+ "importancia_permutacao_auc": {
+  "taxa_atraso_rota": 0.0799,
+  "folga_restante_dias": 0.0674,
+  "taxa_atraso_seller": 0.0355,
+  "n_hist_seller": 0.0217,
+  "dias_ate_postagem": 0.0156,
+  "distancia_km": 0.0095,
+  "post_tarde": 0.0029,
+  "frete": 0.0026,
+  "seller_post_tarde_hist": 0.0024,
+  "n_itens": 0.0018,
+  "prazo_prometido_dias": 0.0017,
+  "peso_g": 0.0005,
+  "frete_share": 0.0004,
+  "mesmo_estado": 0.0004,
+  "preco": -0.0005
+ },
+ "faixas_risco": {
+  "alto": {
+   "pedidos": 5175,
+   "taxa_atraso": 0.262,
+   "pedidos_pct": 9.805
+  },
+  "baixo": {
+   "pedidos": 36438,
+   "taxa_atraso": 0.044,
+   "pedidos_pct": 69.041
+  },
+  "médio": {
+   "pedidos": 11164,
+   "taxa_atraso": 0.099,
+   "pedidos_pct": 21.153
+  }
+ },
+ "limiares_probabilidade": {
+  "alto": 0.129,
+  "medio": 0.045
+ }
+}

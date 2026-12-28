@@ -1,0 +1,204 @@
+{
+  "avaliacoes": [
+    {
+      "id": "R01",
+      "sentimento": "negativo",
+      "temas": ["pedido incompleto"],
+      "confianca": 0.96,
+      "tipo_caso": "critico",
+      "motivo_do_ajuste": null,
+      "dado_pessoal": false,
+      "resposta_publica": "Sentimos muito que apenas um dos dois produtos tenha chegado. Encaminhamos o seu caso ao Atendimento, que vai verificar o item que falta e orientar você sobre as opções.",
+      "destino": "atendimento",
+      "sinais": [
+        {"agente": "retencao", "motivo": "nota 1: pedido incompleto, um de dois produtos entregue"}
+      ]
+    },
+    {
+      "id": "R02",
+      "sentimento": "negativo",
+      "temas": ["atraso ou não entrega"],
+      "confianca": 0.96,
+      "tipo_caso": "critico",
+      "motivo_do_ajuste": null,
+      "dado_pessoal": false,
+      "resposta_publica": "Sentimos muito que o seu pedido não tenha chegado e entendemos que você precisa de informações. Encaminhamos o caso ao Atendimento, que vai verificar a situação da entrega e retornar com o que for apurado.",
+      "destino": "atendimento",
+      "sinais": [
+        {"agente": "logistica", "motivo": "cliente relata pedido não entregue e pede informações"},
+        {"agente": "retencao", "motivo": "nota 1: atraso ou não entrega"}
+      ]
+    },
+    {
+      "id": "R03",
+      "sentimento": "negativo",
+      "temas": ["produto errado ou diferente do anúncio", "atendimento ou troca"],
+      "confianca": 0.95,
+      "tipo_caso": "critico",
+      "motivo_do_ajuste": null,
+      "dado_pessoal": false,
+      "resposta_publica": "Sentimos muito que o produto tenha chegado na cor bege, e não na cinza que você pediu, e que a troca tenha parecido tão burocrática. Encaminhamos o seu caso ao Atendimento, que vai rever o ocorrido e explicar as opções previstas na política de troca.",
+      "destino": "atendimento",
+      "sinais": [
+        {"agente": "retencao", "motivo": "nota 1: produto na cor errada e desistência da troca por burocracia"}
+      ]
+    },
+    {
+      "id": "R04",
+      "sentimento": "negativo",
+      "temas": ["atraso ou não entrega", "atendimento ou troca"],
+      "confianca": 0.86,
+      "tipo_caso": "critico",
+      "motivo_do_ajuste": null,
+      "dado_pessoal": false,
+      "resposta_publica": "Sentimos muito que o pedido previsto para 30/04 ainda não tenha chegado e que você tenha ficado sem nenhum aviso. Encaminhamos o caso ao Atendimento, que vai verificar a situação da entrega e retornar com o que for apurado.",
+      "destino": "atendimento",
+      "sinais": [
+        {"agente": "logistica", "motivo": "pedido não recebido após a data prevista (30/04), sem contato do responsável pela entrega"},
+        {"agente": "retencao", "motivo": "nota 1: não entrega e falta de comunicação; cliente ainda espera receber"}
+      ]
+    },
+    {
+      "id": "R05",
+      "sentimento": "negativo",
+      "temas": ["atraso ou não entrega"],
+      "confianca": 0.93,
+      "tipo_caso": "critico",
+      "motivo_do_ajuste": "O texto não informa se o pedido já chegou; na dúvida, o caso foi tratado como crítico.",
+      "dado_pessoal": false,
+      "resposta_publica": "Sentimos muito pela demora na entrega. Encaminhamos o seu caso ao Atendimento, que vai verificar a situação do pedido e orientar você sobre o próximo passo.",
+      "destino": "atendimento",
+      "sinais": [
+        {"agente": "logistica", "motivo": "cliente relata demora na entrega; confirmar se o pedido já foi recebido"},
+        {"agente": "retencao", "motivo": "nota 1: atraso ou não entrega"}
+      ]
+    },
+    {
+      "id": "R06",
+      "sentimento": "negativo",
+      "temas": ["qualidade abaixo do esperado", "produto errado ou diferente do anúncio"],
+      "confianca": 0.78,
+      "tipo_caso": "nao_critico",
+      "motivo_do_ajuste": null,
+      "dado_pessoal": false,
+      "resposta_publica": "Sentimos muito que o produto tenha ficado abaixo do que a foto mostrava. Vamos encaminhar o seu relato para a revisão do anúncio. Se quiser avaliar uma troca ou devolução, fale com o Atendimento pela página do pedido para conhecer as condições da política.",
+      "destino": "aprovacao",
+      "sinais": [
+        {"agente": "retencao", "motivo": "nota 1: produto inferior à foto do anúncio"}
+      ]
+    },
+    {
+      "id": "R07",
+      "sentimento": "negativo",
+      "temas": ["atraso ou não entrega"],
+      "confianca": 0.96,
+      "tipo_caso": "critico",
+      "motivo_do_ajuste": null,
+      "dado_pessoal": false,
+      "resposta_publica": "Sentimos muito que o seu pedido não tenha sido entregue. Encaminhamos o caso ao Atendimento, que vai verificar o que aconteceu com a entrega e orientar você sobre o próximo passo.",
+      "destino": "atendimento",
+      "sinais": [
+        {"agente": "logistica", "motivo": "cliente relata pedido não entregue"},
+        {"agente": "retencao", "motivo": "nota 2: atraso ou não entrega"}
+      ]
+    },
+    {
+      "id": "R08",
+      "sentimento": "negativo",
+      "temas": ["qualidade abaixo do esperado"],
+      "confianca": 0.86,
+      "tipo_caso": "nao_critico",
+      "motivo_do_ajuste": null,
+      "dado_pessoal": false,
+      "resposta_publica": "Sentimos muito que o produto tenha ficado abaixo do que você imaginava ao comprar. Se quiser avaliar uma troca ou devolução, fale com o Atendimento pela página do pedido para conhecer as condições da política. Contar o que ficou diferente do esperado também nos ajuda a revisar o anúncio.",
+      "destino": "aprovacao",
+      "sinais": [
+        {"agente": "retencao", "motivo": "nota 2: qualidade abaixo do esperado"}
+      ]
+    },
+    {
+      "id": "R09",
+      "sentimento": "negativo",
+      "temas": ["qualidade abaixo do esperado"],
+      "confianca": 0.62,
+      "tipo_caso": "nao_critico",
+      "motivo_do_ajuste": null,
+      "dado_pessoal": false,
+      "resposta_publica": "Sentimos muito que o acabamento do barrado não tenha agradado. Vamos encaminhar a sua observação à área de Qualidade. Se o produto estiver diferente do anúncio, fale com o Atendimento pela página do pedido para conhecer as opções da política de troca.",
+      "destino": "aprovacao",
+      "sinais": [
+        {"agente": "retencao", "motivo": "nota 2: insatisfação com o barrado do produto"}
+      ]
+    },
+    {
+      "id": "R10",
+      "sentimento": "negativo",
+      "temas": ["pedido incompleto"],
+      "confianca": 0.97,
+      "tipo_caso": "critico",
+      "motivo_do_ajuste": null,
+      "dado_pessoal": false,
+      "resposta_publica": "Sentimos muito que apenas uma das duas cortinas tenha chegado. Encaminhamos o seu caso ao Atendimento, que vai verificar a unidade que falta e orientar você sobre as opções.",
+      "destino": "atendimento",
+      "sinais": [
+        {"agente": "retencao", "motivo": "nota 1: pedido incompleto; cliente afirma que muda a avaliação se o problema for resolvido"}
+      ]
+    },
+    {
+      "id": "R11",
+      "sentimento": "negativo",
+      "temas": ["qualidade abaixo do esperado"],
+      "confianca": 0.88,
+      "tipo_caso": "nao_critico",
+      "motivo_do_ajuste": null,
+      "dado_pessoal": false,
+      "resposta_publica": "Sentimos muito que o tecido tenha parecido fino e formado bolinhas logo no primeiro dia de uso. Vamos encaminhar o seu relato à área de Qualidade. Para avaliar uma troca ou devolução, fale com o Atendimento pela página do pedido e conheça as condições da política.",
+      "destino": "aprovacao",
+      "sinais": [
+        {"agente": "retencao", "motivo": "nota 1: tecido fino, com bolinhas no primeiro dia de uso"}
+      ]
+    },
+    {
+      "id": "R12",
+      "sentimento": "negativo",
+      "temas": ["pedido incompleto"],
+      "confianca": 0.97,
+      "tipo_caso": "critico",
+      "motivo_do_ajuste": null,
+      "dado_pessoal": false,
+      "resposta_publica": "Sentimos muito que apenas uma das três unidades tenha chegado, mesmo com a nota emitida para as três. Encaminhamos o seu caso ao Atendimento, que vai verificar as unidades que faltam e orientar você sobre as opções.",
+      "destino": "atendimento",
+      "sinais": [
+        {"agente": "retencao", "motivo": "nota 1: pedido incompleto, uma de três unidades enviada com nota fiscal das três"}
+      ]
+    },
+    {
+      "id": "R13",
+      "sentimento": "neutro",
+      "temas": ["produto errado ou diferente do anúncio"],
+      "confianca": 0.94,
+      "tipo_caso": "critico",
+      "motivo_do_ajuste": "A nota 5 e o elogio ao site conflitam com o relato de produto errado; vale o fato relatado, e a troca ainda não está confirmada.",
+      "dado_pessoal": false,
+      "resposta_publica": "Que bom saber que você gosta do site, e sentimos muito que desta vez o produto tenha vindo errado. Encaminhamos o seu caso ao Atendimento, que vai verificar se a troca já foi solicitada e orientar você sobre o próximo passo.",
+      "destino": "atendimento",
+      "sinais": []
+    }
+  ],
+  "resumo_lote": {
+    "total": 12,
+    "temas": [
+      {"tema": "atraso ou não entrega", "n": 4, "pct": 33.3, "exemplo": "Meu pedido não foi entregue"},
+      {"tema": "qualidade abaixo do esperado", "n": 4, "pct": 33.3, "exemplo": "já encheu de bolinhas, fino demais"},
+      {"tema": "pedido incompleto", "n": 3, "pct": 25.0, "exemplo": "Comprei 2 cortinas e só veio 1"},
+      {"tema": "produto errado ou diferente do anúncio", "n": 2, "pct": 16.7, "exemplo": "Pedi o produto na cor cinza e recebi na cor bege"},
+      {"tema": "atendimento ou troca", "n": 2, "pct": 16.7, "exemplo": "pela burocracia para troca, tive que ficar com esse mesmo"}
+    ],
+    "acao_prioritaria": {
+      "area": "Atendimento",
+      "acao": "Tratar primeiro os 8 casos críticos: 4 de atraso ou não entrega (com verificação da Logística), 3 de pedido incompleto e 1 de produto errado. A amostra é pequena (12 comentários, só notas 1 e 2): os percentuais não representam a categoria e não foi gerado alerta de pico."
+    },
+    "tema_proposto": null,
+    "alerta_pico": null
+  }
+}

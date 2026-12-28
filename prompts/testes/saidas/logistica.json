@@ -1,0 +1,120 @@
+{
+  "casos": [
+    {
+      "id": "L1",
+      "pedido": "08d61eb4…",
+      "faixa_do_modelo": null,
+      "risco": "alto",
+      "probabilidade_modelo": null,
+      "ajuste_do_agente": "Sem probabilidade do modelo, o risco é alto pela regra de prazo: o limite de postagem venceu em 09/03/2018 e não há postagem registrada.",
+      "causa_provavel": "seller",
+      "acoes_executadas": [
+        {
+          "ferramenta": "cobrar_seller",
+          "resumo": "1ª cobrança: informa que o prazo de postagem venceu em 09/03/2018, pede a postagem imediata e solicita resposta em 24 h com a situação do pedido."
+        },
+        {
+          "ferramenta": "registrar_memoria",
+          "resumo": "Gatilho: prazo de postagem vencido; causa provável: seller; ação: 1ª cobrança; desfecho: aguardando resposta."
+        }
+      ],
+      "mensagem_cliente": null,
+      "escalar_para_humano": false,
+      "opcoes_para_humano": [],
+      "acao_preventiva": "Enviar lembrete automático ao seller na véspera do prazo-limite de postagem quando o pedido ainda não tiver sido postado.",
+      "proxima_verificacao": "2018-03-11"
+    },
+    {
+      "id": "L2",
+      "pedido": "08d61eb4…",
+      "faixa_do_modelo": null,
+      "risco": "alto",
+      "probabilidade_modelo": null,
+      "ajuste_do_agente": "O risco segue alto e mais crítico: são 3 dias além do prazo-limite de postagem e a 1ª cobrança, de 10/03/2018, não teve resposta.",
+      "causa_provavel": "seller",
+      "acoes_executadas": [
+        {
+          "ferramenta": "cobrar_seller",
+          "resumo": "2ª e última cobrança dentro da alçada: pede a postagem imediata ou a confirmação de que o item não está disponível e informa que o caso seguiu para Operações."
+        },
+        {
+          "ferramenta": "avisar_cliente",
+          "resumo": "Aviso proativo de que o pedido ainda não foi enviado e está sendo acompanhado, sem prometer nova data."
+        },
+        {
+          "ferramenta": "escalar_operacoes",
+          "resumo": "Pedido sem postagem desde o prazo de 09/03/2018, sem resposta do seller; data prometida: 29/03/2018; envia 3 opções para decisão."
+        },
+        {
+          "ferramenta": "registrar_memoria",
+          "resumo": "Gatilho: verificação de 24 h sem resposta; causa provável: seller; ações: 2ª cobrança, aviso ao cliente e escalonamento; desfecho: aguardando Operações."
+        }
+      ],
+      "mensagem_cliente": "Olá! Seu pedido ainda não foi enviado, e nossa equipe já está acompanhando o caso de perto para avisar você assim que houver novidade.",
+      "escalar_para_humano": true,
+      "opcoes_para_humano": [
+        "Contatar o seller por telefone e fixar um prazo final de postagem que ainda preserve a data prometida de 29/03/2018.",
+        "Se o seller não confirmar o envio nesse prazo, oferecer ao cliente a escolha entre continuar aguardando e cancelar o pedido com reembolso.",
+        "Avaliar advertência ao seller por falta de postagem e de resposta, após conferir o histórico dele."
+      ],
+      "acao_preventiva": "Acionar contato direto com o seller já nas primeiras 24 h sem resposta à cobrança de postagem vencida.",
+      "proxima_verificacao": "2018-03-13"
+    },
+    {
+      "id": "L3",
+      "pedido": "08d61eb4…",
+      "faixa_do_modelo": "alto",
+      "risco": "alto",
+      "probabilidade_modelo": 0.574,
+      "ajuste_do_agente": "Mantida a faixa do modelo: a folga restante de 5,1 dias é menor que os 7,7 dias médios da rota, o que indica atraso de cerca de 2 a 3 dias.",
+      "causa_provavel": "seller",
+      "acoes_executadas": [
+        {
+          "ferramenta": "consultar_rastreio",
+          "resumo": "Solicita os eventos da transportadora para confirmar a coleta e acompanhar o trânsito a partir de 23/03/2018."
+        },
+        {
+          "ferramenta": "avisar_cliente",
+          "resumo": "Novo aviso, com fato novo em relação ao de 12/03/2018: o pedido foi enviado, mas pode chegar depois da data prevista."
+        },
+        {
+          "ferramenta": "registrar_memoria",
+          "resumo": "Gatilho: postagem em 23/03/2018, 14 dias após o prazo-limite; causa: seller; ação: aviso ao cliente e acompanhamento do rastreio; atualizar com o desfecho da entrega o caso já escalado em 12/03/2018."
+        }
+      ],
+      "mensagem_cliente": "Boa notícia: seu pedido foi enviado e está a caminho. Há risco de ele chegar depois da data prevista; pedimos desculpas e vamos acompanhar o trajeto e avisar você sobre qualquer novidade.",
+      "escalar_para_humano": false,
+      "opcoes_para_humano": [],
+      "acao_preventiva": "Recalcular a folga em relação ao tempo médio da rota a cada dia sem postagem e alertar Operações antes que ela fique menor que esse tempo.",
+      "proxima_verificacao": "2018-03-24"
+    },
+    {
+      "id": "L4",
+      "pedido": "b5c0376b…",
+      "faixa_do_modelo": "baixo",
+      "risco": "alto",
+      "probabilidade_modelo": 0.019,
+      "ajuste_do_agente": "Faixa elevada de baixo para alto por fato que o modelo não viu: paralisação nacional dos caminhoneiros desde 21/05/2018, com bloqueio de estradas e prazos dos Correios ampliados (Agência Brasil), a 4 dias da data prometida.",
+      "causa_provavel": "transportadora",
+      "acoes_executadas": [
+        {
+          "ferramenta": "consultar_rastreio",
+          "resumo": "Solicita o último evento de trânsito para verificar se o pedido está parado; o rastreio não está disponível nos dados recebidos."
+        },
+        {
+          "ferramenta": "avisar_cliente",
+          "resumo": "Aviso proativo sobre a possibilidade de atraso causada pelos bloqueios nas estradas, sem prometer nova data."
+        },
+        {
+          "ferramenta": "registrar_memoria",
+          "resumo": "Gatilho: verificação em trânsito; faixa do modelo: baixo; faixa ajustada: alto por evento externo (Agência Brasil, desde 21/05/2018); ação: aviso ao cliente; desfecho: em acompanhamento."
+        }
+      ],
+      "mensagem_cliente": "Seu pedido já foi enviado, mas os bloqueios nas estradas do país podem fazer com que ele chegue depois da data prevista. Estamos acompanhando a entrega e avisaremos você sobre qualquer novidade.",
+      "escalar_para_humano": false,
+      "opcoes_para_humano": [],
+      "acao_preventiva": "Enquanto durar a paralisação, revisar em lote os pedidos em trânsito e ampliar o prazo prometido nas novas compras das rotas afetadas.",
+      "proxima_verificacao": "2018-05-26"
+    }
+  ]
+}

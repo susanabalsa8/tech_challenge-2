@@ -1,0 +1,93 @@
+{
+ "tabelas": {
+  "cust": {
+   "linhas": 99441,
+   "linhas_repetidas": 0,
+   "chave_repetida": 0
+  },
+  "orders": {
+   "linhas": 99441,
+   "linhas_repetidas": 0,
+   "chave_repetida": 0
+  },
+  "items": {
+   "linhas": 112650,
+   "linhas_repetidas": 0,
+   "chave_repetida": 0
+  },
+  "pay": {
+   "linhas": 103886,
+   "linhas_repetidas": 0,
+   "chave_repetida": 0
+  },
+  "prod": {
+   "linhas": 32951,
+   "linhas_repetidas": 0,
+   "chave_repetida": 0
+  },
+  "sell": {
+   "linhas": 3095,
+   "linhas_repetidas": 0,
+   "chave_repetida": 0
+  },
+  "geo": {
+   "linhas": 1000163,
+   "linhas_repetidas": 261831,
+   "chave_repetida": null
+  },
+  "tr": {
+   "linhas": 71,
+   "linhas_repetidas": 0,
+   "chave_repetida": 0
+  },
+  "rev": {
+   "linhas": 99224,
+   "linhas_repetidas": null,
+   "chave_repetida": 551
+  }
+ },
+ "pedidos": {
+  "inicial": 99441,
+  "nao_entregues": 2963,
+  "entregues_sem_data": 8,
+  "final": 96470,
+  "atrasados": 6534
+ },
+ "avaliacoes": {
+  "inicial": 99224,
+  "avaliacoes_antigas_do_mesmo_pedido": 551,
+  "final": 98673,
+  "sem_comentario": 57898,
+  "com_comentario": 40775,
+  "negativos_com_comentario": 10839
+ },
+ "modelo_risco": {
+  "inicial": 96470,
+  "sem_data_postagem_ou_limite": 1,
+  "fora_da_janela_2016": 267,
+  "treino_2017": 43425,
+  "teste_2018": 52777,
+  "final": 96202,
+  "sem_coordenada_cep": 478,
+  "com_item_sem_peso": 16
+ },
+ "clientes": {
+  "pedidos": 99441,
+  "clientes_unicos": 96096,
+  "periodo_inteiro_pct": 3.1,
+  "ate_90d_da_1a_compra_pct": 2.35,
+  "ate_90d_da_1a_compra_n": 78125,
+  "entregues_n": 93247,
+  "recompraram_antes_d7_n": 1291,
+  "elegivel_d7_90d_pct": 0.93,
+  "elegivel_d7_90d_n": 33581,
+  "elegivel_d7_90d_voltaram": 312
+ },
+ "ausentes": {
+  "produtos_sem_categoria": 610,
+  "produtos_sem_peso": 2,
+  "pedidos_sem_item": 775,
+  "pedidos_sem_pagamento": 1,
+  "pedidos_sem_avaliacao": 768
+ }
+}

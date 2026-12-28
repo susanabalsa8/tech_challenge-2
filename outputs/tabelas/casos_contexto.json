@@ -1,0 +1,36 @@
+{
+ "frequencia_do_conflito": {
+  "logistica": {
+   "baixo": {
+    "greve_n": 605,
+    "greve_atraso_pct": 9.6,
+    "demais_n": 35833,
+    "demais_atraso_pct": 4.3
+   },
+   "médio": {
+    "greve_n": 182,
+    "greve_atraso_pct": 19.8,
+    "demais_n": 10982,
+    "demais_atraso_pct": 9.8
+   },
+   "alto": {
+    "greve_n": 84,
+    "greve_atraso_pct": 36.9,
+    "demais_n": 5091,
+    "demais_atraso_pct": 26.0
+   }
+  },
+  "reviews": {
+   "nota_4_5_com_comentario": 26398,
+   "com_termo_de_problema": 269
+  },
+  "retencao": {
+   "nota_1_2_com_comentario": 10839,
+   "so_elogio": 43
+  }
+ },
+ "desfecho_real_logistica_L4": {
+  "entregue_em": "2018-06-02",
+  "dias_de_atraso": 4
+ }
+}

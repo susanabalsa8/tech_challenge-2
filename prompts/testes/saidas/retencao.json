@@ -1,0 +1,150 @@
+{
+  "clientes": [
+    {
+      "id": "C1",
+      "cliente": "b5500a…",
+      "elegivel": true,
+      "motivo_inelegivel": null,
+      "perfil": "Compra de brinquedos de R$ 51,25 (faixa de preço baixa), no cartão em 1x, com frete de 17,7% do pedido, em SP.",
+      "trilha_pela_regra": "recompra",
+      "trilha": "recompra",
+      "motivo_do_ajuste": null,
+      "potencial": "medio",
+      "ajuste_por_memoria": null,
+      "plano": {
+        "oferta": "Sugestão de itens complementares a brinquedos, sem cupom; itens a confirmar no catálogo antes do envio.",
+        "mensagem": "Que bom que você gostou da sua compra de brinquedos! Separamos algumas ideias que combinam com ela: dê uma olhada quando quiser.",
+        "canal": "email",
+        "data": "2018-09-03"
+      },
+      "alcada": "autonoma",
+      "motivo": "Nota 5 sem atraso leva à recompra; o potencial é médio porque a compra é recente (22 dias), mas a categoria recompra 2,4%, abaixo de 3,5%."
+    },
+    {
+      "id": "C2",
+      "cliente": "99f7fa…",
+      "elegivel": true,
+      "motivo_inelegivel": null,
+      "perfil": "Compra de móveis de escritório de R$ 676,16 (faixa de preço alta), no boleto em 1x, com frete de 11,3% do pedido, em SP.",
+      "trilha_pela_regra": "recompra",
+      "trilha": "recompra",
+      "motivo_do_ajuste": null,
+      "potencial": "medio",
+      "ajuste_por_memoria": null,
+      "plano": {
+        "oferta": "Sugestão de itens complementares a móveis de escritório, sem cupom; itens a confirmar no catálogo e envio só após a aprovação do CRM.",
+        "mensagem": "Obrigado por avaliar tão bem a sua compra de móveis de escritório! Reunimos sugestões para completar o seu espaço de trabalho: veja se alguma faz sentido para você.",
+        "canal": "email",
+        "data": "2018-09-04"
+      },
+      "alcada": "aprovacao_crm",
+      "motivo": "Nota 5 sem atraso e compra há 28 dias em categoria de 2,3% dão recompra com potencial médio, mas a 1ª compra acima de R$ 500 exige aprovação do CRM."
+    },
+    {
+      "id": "C3",
+      "cliente": "3b7860…",
+      "elegivel": true,
+      "motivo_inelegivel": null,
+      "perfil": "Compra de bolsas e acessórios de moda de R$ 47,44 (faixa de preço baixa), no boleto em 1x, com frete de 15,9% do pedido, em SP.",
+      "trilha_pela_regra": "recompra",
+      "trilha": "recompra",
+      "motivo_do_ajuste": null,
+      "potencial": "alto",
+      "ajuste_por_memoria": null,
+      "plano": {
+        "oferta": "Sugestão de acessórios que combinam com a 1ª compra, sem cupom; itens a confirmar no catálogo antes do envio.",
+        "mensagem": "Ficamos felizes que você tenha gostado da sua compra de bolsas e acessórios! Escolhemos algumas sugestões para combinar com ela: confira quando quiser.",
+        "canal": "email",
+        "data": "2018-09-03"
+      },
+      "alcada": "autonoma",
+      "motivo": "Nota 5 sem atraso, categoria com 5,7% de recompra e compra há 21 dias atendem aos dois sinais de potencial alto, sem necessidade de incentivo."
+    },
+    {
+      "id": "C4",
+      "cliente": "d954f2…",
+      "elegivel": true,
+      "motivo_inelegivel": null,
+      "perfil": "Compra de ferramentas de construção de R$ 59,87 (faixa de preço baixa), no boleto em 1x, com frete de 23,2% do pedido, em SP.",
+      "trilha_pela_regra": "reversao",
+      "trilha": "reversao",
+      "motivo_do_ajuste": null,
+      "potencial": "medio",
+      "ajuste_por_memoria": null,
+      "plano": {
+        "oferta": "Pedido de desculpas pelo atraso e acompanhamento do caso, sem cupom e sem oferta de produto.",
+        "mensagem": "A entrega da sua compra de ferramentas de construção atrasou, e pedimos desculpas por isso. Se ainda houver algo a resolver, responda a este e-mail para acompanharmos o seu caso.",
+        "canal": "email",
+        "data": "2018-09-03"
+      },
+      "alcada": "autonoma",
+      "motivo": "Nota 1 com atraso pede reversão antes de qualquer venda; o envio depende de confirmar que não há caso crítico aberto no Atendimento, dado que não foi informado."
+    },
+    {
+      "id": "C5",
+      "cliente": "86355a…",
+      "elegivel": true,
+      "motivo_inelegivel": null,
+      "perfil": "Compra de papelaria de R$ 43,08 (faixa de preço baixa), no cartão em 1x, com frete alto (44,3% do pedido), em PE.",
+      "trilha_pela_regra": "reversao",
+      "trilha": "reversao",
+      "motivo_do_ajuste": null,
+      "potencial": "medio",
+      "ajuste_por_memoria": null,
+      "plano": {
+        "oferta": "Pedido de desculpas pelo atraso, acompanhamento do caso e ajuda para comparar opções de frete, sem cupom e sem prometer frete grátis ou reduzido.",
+        "mensagem": "A entrega da sua compra de papelaria atrasou, e pedimos desculpas por isso. Responda a este e-mail se algo ficou pendente ou se quiser ajuda para comparar as opções de frete em um próximo pedido.",
+        "canal": "email",
+        "data": "2018-09-03"
+      },
+      "alcada": "autonoma",
+      "motivo": "Nota 1 com atraso pede reversão, e o frete de 44,3% justifica mostrar opções de entrega; o envio depende de confirmar que não há caso crítico aberto no Atendimento, dado que não foi informado."
+    },
+    {
+      "id": "C6",
+      "cliente": "4f0a93…",
+      "elegivel": true,
+      "motivo_inelegivel": null,
+      "perfil": "Compra de iluminação de R$ 102,48 (faixa de preço intermediária), no cartão em 5x, com frete alto (26,8% do pedido), em MS.",
+      "trilha_pela_regra": "reversao",
+      "trilha": "reversao",
+      "motivo_do_ajuste": null,
+      "potencial": "medio",
+      "ajuste_por_memoria": null,
+      "plano": {
+        "oferta": "Escuta sobre o que faltou na experiência, com informação sobre opções de frete e condições de parcelamento, sem cupom; condições a confirmar no sistema comercial.",
+        "mensagem": "Vimos que a sua compra de iluminação poderia ter sido melhor e queremos entender o que faltou: responda a este e-mail e acompanharemos o seu caso. Se precisar, também mostramos as opções de frete e de parcelamento disponíveis para um próximo pedido.",
+        "canal": "email",
+        "data": "2018-09-03"
+      },
+      "alcada": "autonoma",
+      "motivo": "Nota 3 sem atraso leva à reversão; o potencial é médio pela compra há 39 dias, já que a taxa de recompra da categoria não foi informada e não permite confirmar potencial alto."
+    },
+    {
+      "id": "C7",
+      "cliente": "18800c…",
+      "elegivel": true,
+      "motivo_inelegivel": null,
+      "perfil": "Compra de utilidades domésticas de R$ 303,63 (faixa de preço média-alta), no boleto em 1x, com frete de 17,0% do pedido, em MG.",
+      "trilha_pela_regra": "reversao",
+      "trilha": "recompra",
+      "motivo_do_ajuste": "A nota 1 contradiz os fatos: o comentário é só de elogio ao produto e a entrega chegou 7 dias antes do prazo, o que sugere engano no preenchimento da nota.",
+      "potencial": "medio",
+      "ajuste_por_memoria": null,
+      "plano": {
+        "oferta": "Sugestão de itens complementares para a área de serviço, sem cupom; itens a confirmar no catálogo antes do envio.",
+        "mensagem": "Que bom saber que a sua compra de utilidades domésticas ficou ótima na área de serviço! Reunimos sugestões que combinam com ela e, se algo não saiu como esperado, é só responder a este e-mail.",
+        "canal": "email",
+        "data": "2018-02-06"
+      },
+      "alcada": "autonoma",
+      "motivo": "Comentário e entrega indicam satisfação, e a compra há 30 dias em categoria de 2,8% dá potencial médio; a mensagem deixa um canal aberto caso a nota 1 seja intencional."
+    }
+  ],
+  "resumo": {
+    "alto": 1,
+    "medio": 6,
+    "baixo": 0,
+    "para_aprovacao": 1
+  }
+}

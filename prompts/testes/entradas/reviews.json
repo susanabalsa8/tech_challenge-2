@@ -1,0 +1,74 @@
+{
+ "instrucao": "R01 a R12: lote real com recorte de 12 comentários; R13: avaliação avulsa em tempo real",
+ "recorte_do_lote": "cama, mesa e banho · maio/2018 · notas 1 e 2",
+ "avaliacoes": [
+  {
+   "id": "R01",
+   "nota": 1,
+   "comentario": "Comprei dois produtos e só entregou um."
+  },
+  {
+   "id": "R02",
+   "nota": 1,
+   "comentario": "Meu pedido não foi entregue.... Gostaria de maiores informações"
+  },
+  {
+   "id": "R03",
+   "nota": 1,
+   "comentario": "Pedi o produto na cor cinza e recebi na cor bege, pela burocracia para troca, tive que ficar com esse mesmo,  Pessimima experiência, erro primario."
+  },
+  {
+   "id": "R04",
+   "nota": 1,
+   "comentario": "O produto tinha data prevista para o dia 30/04 até agora não foi recebido e nenhuma ligação da responsável pela entrega. Nenhum email, nada. Estou no aguardo! Ainda tenho esperanças de receber."
+  },
+  {
+   "id": "R05",
+   "nota": 1,
+   "comentario": "Demora na entrega"
+  },
+  {
+   "id": "R06",
+   "nota": 1,
+   "comentario": "Produto muito inferior ao que aparece na foto de compra.  "
+  },
+  {
+   "id": "R07",
+   "nota": 2,
+   "comentario": "Meu pedido não foi entregue"
+  },
+  {
+   "id": "R08",
+   "nota": 2,
+   "comentario": "O produto é inferior ao que imaginei estar comprando"
+  },
+  {
+   "id": "R09",
+   "nota": 2,
+   "comentario": "Veio com barrado de fralda. Pode melhorar"
+  },
+  {
+   "id": "R10",
+   "nota": 1,
+   "comentario": "Veio faltando produto  Comprei 2 cortinas e só veio 1  Quando resolver o problema mudo minha avaliação."
+  },
+  {
+   "id": "R11",
+   "nota": 1,
+   "comentario": "No mesmo dia que usei já encheu de bolinhas, fino demais "
+  },
+  {
+   "id": "R12",
+   "nota": 1,
+   "comentario": "Eu comprei três unidades de um produto e a empresa, apesar de ter expedido nota dos três, enviou somente uma unidade"
+  },
+  {
+   "id": "R13",
+   "nota": 5,
+   "comentario": "Gosto muito desse site, pela primeira vez o produto veio errado, creio que jã estão providenciando a troca.",
+   "status_pedido": "delivered",
+   "data_prometida": "2017-07-28",
+   "data_entrega": "2017-07-21"
+  }
+ ]
+}

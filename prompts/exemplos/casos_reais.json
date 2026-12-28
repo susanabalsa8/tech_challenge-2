@@ -1,0 +1,168 @@
+{
+ "logistica": {
+  "pedido": "08d61eb4…",
+  "data_compra": "2018-03-05",
+  "data_prometida": "2018-03-29",
+  "prazo_limite_postagem": "2018-03-09",
+  "data_postagem": "2018-03-23",
+  "rota": "PR → SP",
+  "categoria": "computers_accessories",
+  "frete": 14.17,
+  "distancia_km": 445,
+  "historico_atraso_rota_pct": 3.2,
+  "historico_atraso_seller_pct": 8.2,
+  "folga_restante_dias": 5.1,
+  "probabilidade_atraso_modelo": 0.574,
+  "faixa_modelo": "alto",
+  "desfecho_real": "entregue em 2018-04-03 (5 dias de atraso)",
+  "avaliacao_real": {
+   "nota": 2,
+   "comentario": "prazo longo demais e ainda não chegou....."
+  }
+ },
+ "reviews": {
+  "recorte": "cama, mesa e banho · maio/2018 · notas 1 e 2",
+  "avaliacoes_no_lote": 85,
+  "com_comentario": 69,
+  "amostra": [
+   {
+    "id": "R01",
+    "nota": 1,
+    "comentario": "Comprei dois produtos e só entregou um."
+   },
+   {
+    "id": "R02",
+    "nota": 1,
+    "comentario": "Meu pedido não foi entregue.... Gostaria de maiores informações"
+   },
+   {
+    "id": "R03",
+    "nota": 1,
+    "comentario": "Pedi o produto na cor cinza e recebi na cor bege, pela burocracia para troca, tive que ficar com esse mesmo,  Pessimima experiência, erro primario."
+   },
+   {
+    "id": "R04",
+    "nota": 1,
+    "comentario": "O produto tinha data prevista para o dia 30/04 até agora não foi recebido e nenhuma ligação da responsável pela entrega. Nenhum email, nada. Estou no aguardo! Ainda tenho esperanças de receber."
+   },
+   {
+    "id": "R05",
+    "nota": 1,
+    "comentario": "Demora na entrega"
+   },
+   {
+    "id": "R06",
+    "nota": 1,
+    "comentario": "Produto muito inferior ao que aparece na foto de compra.  "
+   },
+   {
+    "id": "R07",
+    "nota": 2,
+    "comentario": "Meu pedido não foi entregue"
+   },
+   {
+    "id": "R08",
+    "nota": 2,
+    "comentario": "O produto é inferior ao que imaginei estar comprando"
+   },
+   {
+    "id": "R09",
+    "nota": 2,
+    "comentario": "Veio com barrado de fralda. Pode melhorar"
+   },
+   {
+    "id": "R10",
+    "nota": 1,
+    "comentario": "Veio faltando produto  Comprei 2 cortinas e só veio 1  Quando resolver o problema mudo minha avaliação."
+   },
+   {
+    "id": "R11",
+    "nota": 1,
+    "comentario": "No mesmo dia que usei já encheu de bolinhas, fino demais "
+   },
+   {
+    "id": "R12",
+    "nota": 1,
+    "comentario": "Eu comprei três unidades de um produto e a empresa, apesar de ter expedido nota dos três, enviou somente uma unidade"
+   }
+  ]
+ },
+ "retencao": {
+  "data_referencia": "2018-09-01",
+  "clientes": [
+   {
+    "cliente": "b5500a…",
+    "uf": "SP",
+    "categoria_1a_compra": "toys",
+    "valor_pago": 51.25,
+    "pagamento": "credit_card em 1x",
+    "peso_frete_pct": 17.7,
+    "dias_desde_compra": 22,
+    "nota": 5,
+    "entrega_atrasou": false
+   },
+   {
+    "cliente": "99f7fa…",
+    "uf": "SP",
+    "categoria_1a_compra": "office_furniture",
+    "valor_pago": 676.16,
+    "pagamento": "boleto em 1x",
+    "peso_frete_pct": 11.3,
+    "dias_desde_compra": 28,
+    "nota": 5,
+    "entrega_atrasou": false
+   },
+   {
+    "cliente": "3b7860…",
+    "uf": "SP",
+    "categoria_1a_compra": "fashion_bags_accessories",
+    "valor_pago": 47.44,
+    "pagamento": "boleto em 1x",
+    "peso_frete_pct": 15.9,
+    "dias_desde_compra": 21,
+    "nota": 5,
+    "entrega_atrasou": false
+   },
+   {
+    "cliente": "d954f2…",
+    "uf": "SP",
+    "categoria_1a_compra": "construction_tools_construction",
+    "valor_pago": 59.87,
+    "pagamento": "boleto em 1x",
+    "peso_frete_pct": 23.2,
+    "dias_desde_compra": 28,
+    "nota": 1,
+    "entrega_atrasou": true
+   },
+   {
+    "cliente": "86355a…",
+    "uf": "PE",
+    "categoria_1a_compra": "stationery",
+    "valor_pago": 43.08,
+    "pagamento": "credit_card em 1x",
+    "peso_frete_pct": 44.3,
+    "dias_desde_compra": 30,
+    "nota": 1,
+    "entrega_atrasou": true
+   },
+   {
+    "cliente": "4f0a93…",
+    "uf": "MS",
+    "categoria_1a_compra": "construction_tools_lights",
+    "valor_pago": 102.48,
+    "pagamento": "credit_card em 5x",
+    "peso_frete_pct": 26.8,
+    "dias_desde_compra": 39,
+    "nota": 3,
+    "entrega_atrasou": false
+   }
+  ],
+  "recompra_hist_categoria_pct": {
+   "construction_tools_construction": 2.4,
+   "fashion_bags_accessories": 5.7,
+   "office_furniture": 2.3,
+   "stationery": 2.2,
+   "toys": 2.4
+  }
+ }
+}
